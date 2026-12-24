@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Counterwise: financing demo</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div><strong>Counterwise</strong> <span class="tag" id="mode">Sample data. Not an offer of financing.</span></div>
+  <div class="who">
+    <label>Simulated role <select id="account"></select></label>
+    <label><input type="checkbox" id="owner" checked> Owner or admin</label>
+  </div>
+</header>
+<main>
+  <section aria-labelledby="h-customer">
+    <h1 id="h-customer">What your customer sees</h1>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div id="card" class="card" aria-live="polite">Loading</div>
+    <div id="sales"></div>
+  </section>
+  <section aria-labelledby="h-steps" id="steps-box">
+    <h2 id="h-steps">Make something happen</h2>
+    <div id="steps" class="buttons"></div>
+  </section>
+  <section aria-labelledby="h-system">
+    <h2 id="h-system">What your system receives</h2>
+    <ol id="events" class="log"></ol>
+    <h2>Mock outbox (no email sent)</h2>
+    <div id="emails"></div>
+    <h2>Capital transactions</h2>
+    <div class="scroll"><table><thead><tr><th>Type</th><th>Reason</th><th class="n">Amount</th></tr></thead><tbody id="transactions"></tbody></table></div>
+  </section>
+</main>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

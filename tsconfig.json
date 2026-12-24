@@ -1,0 +1,4 @@
+{
+  "compilerOptions": {"checkJs": true, "allowJs": true, "noEmit": true, "module": "nodenext", "target": "es2023", "strict": true, "skipLibCheck": true},
+  "files": ["gateway-stripe.mjs"]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "stripe-capital-starter",
+  "version": "1.0.0",
+  "description": "Offer business financing to your platform's customers with Stripe Capital. Runs on sample data with no keys.",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.9"},
+  "scripts": {
+    "demo": "node server.mjs",
+    "sandbox": "node server.mjs --sandbox",
+    "test": "node --test",
+    "typecheck": "tsc -p .",
+    "cost": "node cost.mjs",
+    "check-copy": "node check-copy.mjs"
+  },
+  "dependencies": {
+    "@stripe/connect-js": "3.4.12-preview.0",
+    "stripe": "23.5.0-beta.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
